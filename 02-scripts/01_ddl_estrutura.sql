@@ -86,7 +86,7 @@ CONSTRAINT chk_Log_valor_novo CHECK (valor_novo >= 0)
 CREATE TABLE Participante (
 id_participante INT NOT NULL,
 nome VARCHAR(150) NOT NULL,
-CPF VARCHAR(11) NOT NULL,
+CPF VARCHAR(14) NOT NULL,
 EMAIL VARCHAR(200) NOT NULL,
 
 CONSTRAINT pk_Participante PRIMARY KEY (id_participante),
