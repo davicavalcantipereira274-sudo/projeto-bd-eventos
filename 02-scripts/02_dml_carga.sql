@@ -1,10 +1,10 @@
 INSERT INTO Organizador (id_organizador, nome, tipo, CPF) 
  VALUES 
-(1, 'Davi', 'Pessoa Física', '111.111.111-1'),
-(2, 'Lucas', 'Pessoa Física', '222.222.222-2'),
-(3, 'Gabriel', 'Pessoa Física', '333.333.333-3'),
-(4, 'Vitor', 'Pessoa Física', '444.444.444-4'),
-(5, 'Danilo', 'Pessoa Física', '555.555.555-5');
+(1, 'Davi', 'Pessoa Física', '111.111.111-11'),
+(2, 'Lucas', 'Pessoa Física', '222.222.222-22'),
+(3, 'Gabriel', 'Pessoa Física', '333.333.333-33'),
+(4, 'Vitor', 'Pessoa Física', '444.444.444-44'),
+(5, 'Danilo', 'Pessoa Física', '555.555.555-55');
 
 
 INSERT INTO Organizador (id_organizador, nome, tipo, CNPJ) 
